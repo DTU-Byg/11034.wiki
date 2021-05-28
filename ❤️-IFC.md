@@ -1,0 +1,1 @@
+You can download a great [guide to IFC](https://anvisninger.molio.dk/~/media/6CA9468825534F0E99D05F5AECD588E5.ashx) from Building Smart from BuildingSmart Denmark.
